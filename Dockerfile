@@ -1,4 +1,4 @@
-FROM node:21-alpine
+FROM node:26-alpine
 
 WORKDIR /usr/src/wavebreaker
 
@@ -6,15 +6,13 @@ WORKDIR /usr/src/wavebreaker
 # A wildcard is used to ensure both package.json AND package-lock.json are copied
 # where available (npm@5+)
 COPY package*.json ./
-COPY yarn.lock ./
-COPY .yarnrc.yml ./
+COPY pnpm*.yaml ./
 COPY prisma ./prisma/
 
-RUN yarn install
-
+RUN pnpm install
 
 # Generate Prisma client for DB stuff
-RUN npx prisma generate
+RUN pnpm prisma7 generate
 
 # Bundle app source
 COPY . .

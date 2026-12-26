@@ -1,10 +1,12 @@
 import { PrismaClient, Song, User } from "@prisma/client";
+import { PrismaPg } from '@prisma/adapter-pg'
 import Redis from "ioredis";
 import { getUserRank } from "./rankings";
 
 export const redis = new Redis(process.env.REDIS_URL);
 
-const prismaOrig = new PrismaClient();
+const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL })
+const prismaOrig = new PrismaClient({ adapter })
 //potentially hacky solution for leaderboard
 export const prisma = prismaOrig.$extends({
   name: "leaderboardExt",

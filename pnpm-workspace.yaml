@@ -1,0 +1,9 @@
+allowBuilds:
+  '@prisma/client': set this to true or false
+  esbuild: true
+permissions:
+  '@prisma/engines':
+    build: true
+  prisma:
+    build: true
+    skills: false
