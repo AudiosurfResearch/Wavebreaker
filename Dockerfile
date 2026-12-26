@@ -15,7 +15,7 @@ COPY prisma ./prisma/
 RUN pnpm install
 
 # Generate Prisma client for DB stuff
-RUN pnpm prisma7 generate
+RUN pnpm prisma generate
 
 # Bundle app source
 COPY . .
