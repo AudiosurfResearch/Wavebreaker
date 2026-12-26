@@ -52,6 +52,7 @@
     "discord.js": "^14.29.0",
     "fastify": "^5.12.10",
     "fastify-https-redirect": "^1.0.4",
+    "fastify-plugin": "^6.0.1",
     "ioredis": "^6.2.0",
     "musicbrainz-api": "^0.10.3",
     "node-steam-openid": "^2.0.0",

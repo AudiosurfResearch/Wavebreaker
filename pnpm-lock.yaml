@@ -199,6 +199,9 @@ importers:
       fastify-https-redirect:
         specifier: ^1.0.4
         version: 1.0.4
+      fastify-plugin:
+        specifier: ^6.0.1
+        version: 6.0.1
       ioredis:
         specifier: ^6.2.0
         version: 6.2.0
