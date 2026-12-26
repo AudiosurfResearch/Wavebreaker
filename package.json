@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Backend of Wavebreaker, an open-source reimplementation of Audiosurf's game server",
   "main": "index.js",
+  "packageManager": "pnpm@12.11.0",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc -p tsconfig.json",
